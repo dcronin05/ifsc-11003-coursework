@@ -169,6 +169,13 @@ body {
   padding: 0 1rem;
 }
 
+#disclaimer {
+  font-size: 0.7rem;
+  text-align: center;
+  color: var(--text-color);
+  margin-top: 20px;
+}
+
 #progressive-enhancement-reflection, .boxed {
   padding: 20px;
   border: 1px solid var(--border-color);
