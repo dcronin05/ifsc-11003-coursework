@@ -160,11 +160,12 @@ body {
   padding: 0 1rem;
 }
 
-#main-content {
+#main-content, #progressive-enhancement-reflection {
   padding: 20px;
   border: 1px solid var(--border-color);
   border-radius: 12px;
   background-color: var(--card-bg);
+  margin: 10px auto;
 }
 
 #blog {
@@ -298,7 +299,7 @@ blockquote {
   color: var(--text-light);
 }
 
-cite {
+blockquote cite {
   display: block;
   margin-top: 10px;
   text-align: right;
