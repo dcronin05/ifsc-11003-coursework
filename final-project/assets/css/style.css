@@ -32,15 +32,15 @@
 
 /* Skip link utility: hidden until focused */
 .visually-hidden {
-    border: 0;
-    clip: rect(0, 0, 0, 0);
-    height: 1px;
-    margin: -1px;
-    overflow: hidden;
-    padding: 0;
-    position: absolute;
-    white-space: nowrap;
-    width: 1px;
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
 }
 
 /* -------- Utility Styles --------*/
@@ -70,7 +70,8 @@
   font-weight: bold;
 }
 
-#site-name, #sub-folder {
+#site-name,
+#sub-folder {
   color: var(--text-light);
   font-weight: bold;
 }
@@ -88,8 +89,16 @@
 }
 
 @keyframes cursor-blink {
-    0%, 49% { opacity: 1; }
-    50%, 100% { opacity: 0; }
+
+  0%,
+  49% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+  }
 }
 
 .menu {
@@ -183,7 +192,8 @@ body {
   margin-top: 20px;
 }
 
-#progressive-enhancement-reflection, .boxed {
+#progressive-enhancement-reflection,
+.boxed {
   padding: 20px;
   border: 1px solid var(--border-color);
   border-radius: 12px;
@@ -217,6 +227,56 @@ body {
   padding: 10px;
 }
 
+label {
+  display: block;
+  margin-top: 1rem;
+}
+
+input,
+textarea,
+button {
+  padding: 10px;
+  font: inherit;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+}
+
+input,
+textarea {
+  width: 100%;
+  color: var(--text-light);
+  background-color: var(--bg-color);
+}
+
+button {
+  display: block;
+  margin-top: 1rem;
+  background-color: var(--accent-color);
+  background-color: var(--accent-color);
+  
+}
+
+button:hover {
+  /* font-weight: bold; */
+  background-color: var(--text-color);
+  cursor: pointer;
+  border: 2px solid var(--accent-color);
+}
+
+fieldset {
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background-color: var(--card-bg);
+}
+
+::placeholder {
+  color: var(--text-color);
+}
+
+:focus-visible {
+  outline: 3px solid var(--blue-accent);
+}
+
 img {
   max-width: 100%;
   height: auto;
@@ -230,6 +290,7 @@ img {
   border-radius: 12px;
   background-color: var(--bg-color);
 }
+
 .img-center {
   display: block;
   border-radius: 11px;
@@ -349,25 +410,38 @@ p {
 }
 
 @media (max-width: 1200px) {
-.home-link { font-size: 1.25rem; }
-.menu { font-size: .8rem; }
+  .home-link {
+    font-size: 1.25rem;
+  }
+
+  .menu {
+    font-size: .8rem;
+  }
 }
 
 @media (max-width: 1000px) {
   body {
     margin: 0 0;
   }
+
   .navbar {
     flex-direction: column;
     gap: 15px;
   }
+
   .home-link {
     flex-wrap: wrap;
   }
-  #site-name, #sub-folder {
+
+  #site-name,
+  #sub-folder {
     white-space: nowrap;
   }
-  #blog article { flex: 1 1 100%; }
+
+  #blog article {
+    flex: 1 1 100%;
+  }
+
   .home-link {
     font-size: 1rem;
   }
