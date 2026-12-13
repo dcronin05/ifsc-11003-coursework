@@ -252,7 +252,6 @@ button {
   display: inline-block;
   margin-top: 1rem;
   background-color: var(--accent-color);
-  background-color: var(--accent-color);
 }
 
 button:hover {
@@ -294,6 +293,17 @@ img {
   display: block;
   border-radius: 11px;
   padding: 4px;
+}
+
+dialog {
+  background-color: var(--card-bg);
+  border-radius: 11px;
+  border: 2px solid var(--border-color);
+}
+
+dialog img {
+  display: block;
+  max-height: 90vh;
 }
 
 table {
@@ -426,6 +436,7 @@ p {
   .navbar {
     flex-direction: column;
     gap: 15px;
+    padding: 30px 20px;
   }
 
   .home-link {
@@ -445,4 +456,18 @@ p {
     font-size: 1rem;
   }
 
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  figure {
+    max-width: 100%;
+  }
 }
