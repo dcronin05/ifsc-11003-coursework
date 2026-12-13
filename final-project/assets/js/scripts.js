@@ -23,6 +23,7 @@ form?.addEventListener("submit", async (event) => {
 
 const dialog = document.createElement("dialog");
 const bigImage = document.createElement("img");
+bigImage.alt = "";
 
 dialog.append(bigImage);
 document.body.append(dialog);
