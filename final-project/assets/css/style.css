@@ -43,6 +43,13 @@
   width: 1px;
 }
 
+.visually-hidden:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  clip: auto;
+}
+
 /* -------- Utility Styles --------*/
 .container {
   width: 80vw;
