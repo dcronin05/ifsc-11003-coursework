@@ -135,7 +135,7 @@
 
 figure {
   padding: 0;
-  max-width: 100%;
+  max-width: 50%;
   height: auto;
   display: block;
   margin: 0 auto;
@@ -166,7 +166,7 @@ figcaption {
   font-size: 0.7rem;
   text-align: center;
   color: var(--text-color);
-  margin-top: 5px;
+  margin-bottom: 30px;
 }
 
 body {
@@ -225,7 +225,7 @@ img {
 .img-center-border {
   display: block;
   width: fit-content;
-  margin: 20px auto;
+  margin: 20px auto 10px;
   border: 2px solid var(--border-color);
   border-radius: 12px;
   background-color: var(--bg-color);
