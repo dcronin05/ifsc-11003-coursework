@@ -18,7 +18,7 @@
   <link rel="icon" type="image/svg+xml" href="https://dcron.in/favicon.svg" />
   <link rel="icon" type="image/png" sizes="96x96" href="https://dcron.in/favicon-96x96.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="https://dcron.in/apple-touch-icon.png" />
-  <script src="assets/js/form.js" defer></script>
+  <script src="assets/js/scripts.js" defer></script>
 </head>
 
 <body>
@@ -154,24 +154,24 @@
 
       <p>If you could add one thing to a new Golden Record, what would it be?</p>
 
-      <form action="https://formspree.io/f/mrpkqggr" method="post">
-        <p id="form-message" role="status"></p>
+      <form action="https://formspree.io/f/mrpkqgg" method="post">
         <fieldset>
           <legend>Your idea for the record</legend>
-
+          
           <label for="first">First (required)</label>
           <input type="text" id="first" name="first" autocomplete="given-name" required />
-
+          
           <label for="last">Last (required)</label>
           <input type="text" id="last" name="last" autocomplete="family-name" required />
-
+          
           <label for="email">Email (optional)</label>
           <input type="email" id="email" name="email" autocomplete="email" placeholder="email@example.com" />
-
+          
           <label for="idea">Your idea (required)</label>
           <textarea id="idea" name="idea" rows="6" required
-            placeholder="I would send a single left AirPod...."></textarea>
+          placeholder="I would send a single left AirPod...."></textarea>
           <button type="submit">Send your idea</button>
+          <span id="form-message" role="status"></span>
         </fieldset>
       </form>
     </section>

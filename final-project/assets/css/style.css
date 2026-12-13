@@ -249,11 +249,10 @@ textarea {
 }
 
 button {
-  display: block;
+  display: inline-block;
   margin-top: 1rem;
   background-color: var(--accent-color);
   background-color: var(--accent-color);
-  
 }
 
 button:hover {
